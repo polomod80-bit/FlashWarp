@@ -1,6 +1,6 @@
 (function () {
   // Set your main color here
-  const navColor = '#909FE8'; // Background
+  const navColor = '#FFFF00'; // Background
   
   // Darken a hex color by a percentage (0-1)
   function darkenColor(hex, amount = 0.25) {
