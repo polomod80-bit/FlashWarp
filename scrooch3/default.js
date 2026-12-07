@@ -1,5 +1,5 @@
 (async () => {
-    const DEFAULT_SB3_URL = "https://gaiawindwave90.github.io/ding-ditch/assets/dingditch-default.sb3";
+    const DEFAULT_SB3_URL = "https://polomod80-bit.github.io/FlashWarp/assets/Default.sb3";
 
     // Wait for VM helper
     const waitForVM = () => new Promise(resolve => {
